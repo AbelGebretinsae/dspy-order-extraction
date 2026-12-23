@@ -1,0 +1,49 @@
+id,scenario,message,order_id,item,quantity,delivery_day
+test-01,plain,PO-201 calls for 14 fuses. Deliver Sunday.,PO-201,fuses,14,Sunday
+test-02,word_quantity,"For PO-202, we need a dozen replacement pumps by Friday.",PO-202,replacement pumps,12,Friday
+test-03,missing_field,Send 9 air hoses under PO-203. We will schedule delivery later.,PO-203,air hoses,9,
+test-04,revision,Please ship 8 locknuts instead of the 3 on the draft of PO-204. Due Sunday.,PO-204,locknuts,8,Sunday
+test-05,plain,For Tuesday delivery please order 19 batteries against PO-205.,PO-205,batteries,19,Tuesday
+test-06,word_quantity,Please put three voltage meters on PO-206 for Thursday.,PO-206,voltage meters,3,Thursday
+test-07,missing_field,Can you send 7 drive belts by Tuesday?,,drive belts,7,Tuesday
+test-08,revision,"Tuesday is when we discussed PO-208. Please send 18 cotter pins on Friday, not Tuesday.",PO-208,cotter pins,18,Friday
+test-09,plain,Ship 11 oil seals on Monday for PO-209.,PO-209,oil seals,11,Monday
+test-10,word_quantity,Need a dozen rubber grommets under PO-210 on Saturday.,PO-210,rubber grommets,12,Saturday
+test-11,missing_field,Order safety clips for PO-211 and plan to deliver Sunday. We still need a count.,PO-211,safety clips,,Sunday
+test-12,revision,"PO-212: send 13 bushings; the previous order note said 15. Tuesday is the delivery day.",PO-212,bushings,13,Tuesday
+test-13,plain,Please send 3 outlet covers by Wednesday. This is PO-213.,PO-213,outlet covers,3,Wednesday
+test-14,word_quantity,PO-214 requests half a dozen hex keys for Friday delivery.,PO-214,hex keys,6,Friday
+test-15,missing_field,PO-215 is for 10 foam pads. There is no requested delivery day yet.,PO-215,foam pads,10,
+test-16,revision,The earlier count of 6 conduit fittings is wrong. Use 16 for PO-216 and deliver Thursday.,PO-216,conduit fittings,16,Thursday
+test-17,plain,"PO-217, 20 washers, Saturday delivery.",PO-217,washers,20,Saturday
+test-18,word_quantity,Please get twenty-one lens caps for PO-218 on Monday.,PO-218,lens caps,21,Monday
+test-19,missing_field,Send 2 roller chains. The order reference and day will follow.,,roller chains,2,
+test-20,revision,PO-220 is now for 10 door hinges down from 12. Keep delivery Wednesday.,PO-220,door hinges,10,Wednesday
+test-21,plain,Need 6 drain caps by Thursday on PO-221.,PO-221,drain caps,6,Thursday
+test-22,word_quantity,Twelve heat sinks are needed for PO-222 by Sunday.,PO-222,heat sinks,12,Sunday
+test-23,missing_field,"For PO-223 please order wall mounts. Count and delivery day are both TBD.",PO-223,wall mounts,,
+test-24,revision,Make PO-224 for 7 springs. The first estimate of 5 can be ignored. Friday delivery.,PO-224,springs,7,Friday
+test-25,plain,Arrange 24 name plates for PO-225 on Friday.,PO-225,name plates,24,Friday
+test-26,word_quantity,"PO-226 asks for eight hand wheels, to arrive Wednesday.",PO-226,hand wheels,8,Wednesday
+test-27,missing_field,"Please order floor mats for Monday. We lack a purchase order number and a quantity.",,floor mats,,Monday
+test-28,revision,Ignore the request to ship PO-228 on Friday. Ship 4 patch cables on Saturday instead.,PO-228,patch cables,4,Saturday
+test-29,plain,Deliver 5 hose reels on Thursday under PO-229.,PO-229,hose reels,5,Thursday
+test-30,word_quantity,PO-230 is for half a dozen pipe caps. Deliver on Tuesday.,PO-230,pipe caps,6,Tuesday
+test-31,missing_field,We need 17 strainers by Wednesday. Purchase order number is pending.,,strainers,17,Wednesday
+test-32,revision,Update PO-232 from 23 mesh screens to 12 mesh screens for Tuesday delivery.,PO-232,mesh screens,12,Tuesday
+test-33,plain,"Order PO-233 is for 25 gearboxes, due Tuesday.",PO-233,gearboxes,25,Tuesday
+test-34,word_quantity,Ship a dozen outlet plates for PO-234 on Thursday.,PO-234,outlet plates,12,Thursday
+test-35,missing_field,"Request PO-235 for 8 wall anchors. No date was included.",PO-235,wall anchors,8,
+test-36,revision,"There are 35 hinges in stock. PO-236 orders 11 handles, due Sunday.",PO-236,handles,11,Sunday
+test-37,plain,Saturday delivery requested for PO-237 covering 16 timing wheels.,PO-237,timing wheels,16,Saturday
+test-38,word_quantity,Put seven guard rails on PO-238 to arrive Monday.,PO-238,guard rails,7,Monday
+test-39,missing_field,Order water filters under PO-239. We will send the count later. Friday delivery.,PO-239,water filters,,Friday
+test-40,revision,"We can pack 4 covers per carton, but PO-240 is for 18 covers total. Due Wednesday.",PO-240,covers,18,Wednesday
+test-41,plain,Please reserve 7 reflective panels against PO-241 for Friday.,PO-241,reflective panels,7,Friday
+test-42,word_quantity,For Tuesday send twenty-two hub caps for PO-242.,PO-242,hub caps,22,Tuesday
+test-43,missing_field,We need cylinder mounts. I will follow up with the order number and other details.,,cylinder mounts,,
+test-44,revision,For PO-244 use Thursday instead of Monday as the delivery day for 16 eye bolts.,PO-244,eye bolts,16,Thursday
+test-45,plain,For PO-245 arrange delivery of 11 tube brushes on Sunday.,PO-245,tube brushes,11,Sunday
+test-46,word_quantity,Saturday is the deadline for half a dozen socket covers on PO-246.,PO-246,socket covers,6,Saturday
+test-47,missing_field,PO-247 is for 3 limit switches. Let me know the available delivery days.,PO-247,limit switches,3,
+test-48,revision,PO-248 needs 32 bench feet total; the 8 mentioned earlier is the count in storage. Send Friday.,PO-248,bench feet,32,Friday

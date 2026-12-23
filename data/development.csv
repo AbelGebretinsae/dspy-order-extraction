@@ -1,0 +1,21 @@
+id,scenario,message,order_id,item,quantity,delivery_day
+dev-01,plain,PO-101 requests 8 air filters by Tuesday.,PO-101,air filters,8,Tuesday
+dev-02,word_quantity,For PO-102 please send a dozen bearings on Friday.,PO-102,bearings,12,Friday
+dev-03,missing_field,Please put 5 pressure gauges on PO-103.,PO-103,pressure gauges,5,
+dev-04,revision,For PO-104 order 3 valves instead of 7. Delivery is Monday.,PO-104,valves,3,Monday
+dev-05,plain,Ship 12 cable ties on Friday for PO-105.,PO-105,cable ties,12,Friday
+dev-06,word_quantity,"PO-106, six hose clamps by Wednesday please.",PO-106,hose clamps,6,Wednesday
+dev-07,missing_field,Send 4 relay switches on Thursday please.,,relay switches,4,Thursday
+dev-08,revision,"PO-108 originally said 20 insulation rolls. Change that to 15, due Thursday.",PO-108,insulation rolls,15,Thursday
+dev-09,plain,PO-109 is for 2 gasket kits to arrive Wednesday.,PO-109,gasket kits,2,Wednesday
+dev-10,word_quantity,Put half a dozen washers on PO-110 for Monday.,PO-110,washers,6,Monday
+dev-11,missing_field,PO-111 is for motors with delivery on Saturday. Quantity is still open.,PO-111,motors,,Saturday
+dev-12,revision,"For PO-112 make it 9 seals, not 4. Send on Sunday.",PO-112,seals,9,Sunday
+dev-13,plain,Need 21 screws by Saturday for PO-113.,PO-113,screws,21,Saturday
+dev-14,missing_field,For PO-114 please arrange 9 fan belts. Delivery is TBD.,PO-114,fan belts,9,
+dev-15,word_quantity,"For PO-115, send twenty support brackets by Thursday.",PO-115,support brackets,20,Thursday
+dev-16,revision,"PO-116: change the order from 11 plugs to 16 plugs. Due Wednesday.",PO-116,plugs,16,Wednesday
+dev-17,plain,Order 10 power adapters under PO-117 for Monday delivery.,PO-117,power adapters,10,Monday
+dev-18,missing_field,Place an order for copper tubes. The quantity and arrival day are open.,,copper tubes,,
+dev-19,word_quantity,Can we get twelve retaining rings for PO-119 by Sunday?,PO-119,retaining rings,12,Sunday
+dev-20,revision,For PO-120 the final count is 17 tubes; ignore the earlier count of 25. Due Friday.,PO-120,tubes,17,Friday
